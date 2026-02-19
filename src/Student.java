@@ -11,6 +11,6 @@ public class Student extends Person {
         this.className = className;
     }
  int a = 5;
-
+int b = 10;
 }
                             /
