@@ -10,8 +10,7 @@ public class Student extends Person {
         this.studentId = studentId;
         this.className = className;
     }
-
-
+ int a = 5;
 
 }
                             /
